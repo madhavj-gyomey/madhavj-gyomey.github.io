@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madhav J Niravath · Robotics notebook</title>
+<meta name="description" content="Madhav J Niravath’s robotics projects in ROS, Gazebo, TurtleSim and embedded systems at ASIET, Kalady.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='85' font-size='85'%3E🤖%3C/text%3E%3C/svg%3E">
+<meta name="author" content="Madhav J Niravath">
+<meta name="theme-color" content="#cfe8e0">
+<meta property="og:title" content="Madhav J Niravath | Robotics &amp; Automation">
+<meta property="og:description" content="Turtle Tag, Robo Treasure Hunt and an ESP32 air quality monitor. Project notes from ASIET, Kalady.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Madhav J Niravath","jobTitle":"Robotics and Automation student","sameAs":["https://github.com/madhavj-gyomey","https://in.linkedin.com/in/madhav-j-niravath-2aab5232a"]}</script>
+<style>
+html.opening{overflow:hidden;background:#101013;overscroll-behavior:none}
+.opening #root{visibility:hidden}
+#intro:not([hidden]){display:grid;place-items:center;position:fixed;inset:0;z-index:100;background:#101013;color:#fffdf4;cursor:pointer}
+#intro button{position:absolute;top:24px;right:24px;opacity:0;font:16px system-ui;color:white;background:#101013;border:0;padding:10px}
+#intro button:focus-visible{opacity:1}
+.lockup{position:relative;width:min(54vw,104svh);aspect-ratio:3;pointer-events:none}
+.wing,.aperture,.aperture img{position:absolute;inset:0;width:100%;height:100%}
+.wing{display:flex;align-items:center}
+.wing svg{height:28.8%;width:auto;position:absolute}
+.start{transform-origin:49% 50%;transform:scale(.833333)}
+.end{transform-origin:51% 50%;transform:scale(.833333)}
+.start svg{right:50.45%}
+.end svg{left:50.45%}
+.aperture{isolation:isolate;overflow:hidden;transform:scale(0)}
+.aperture img{-o-object-fit:cover;object-fit:cover}
+@media(max-width:650px){.lockup{width:53vw}.wing svg{height:31.2%}}
+</style>
+  <script type="module" crossorigin src="./assets/index-D15jRSbB.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-WP5yLdED.css">
+</head>
+<body>
+<div id="intro" hidden>
+ <button type="button">Skip intro</button>
+ <div class="lockup" role="img" aria-label="Madhav">
+  <div class="wing start"><svg viewBox="0 0 282 100" fill="currentColor" aria-hidden="true">
+   <path d="M0 100V0H28L48 57L68 0H96V100H75V36L54 94H41L21 36V100Z"/>
+   <path fill-rule="evenodd" d="M100 100L134 0H160L194 100H170L164 79H129L123 100ZM134 61H159L147 21Z"/>
+   <path fill-rule="evenodd" d="M198 0H232C266 0 282 18 282 50S266 100 232 100H198ZM220 19V81H232C251 81 259 70 259 50S251 19 232 19Z"/>
+  </svg></div>
+  <div class="aperture" aria-hidden="true"></div>
+  <div class="wing end"><svg viewBox="0 0 266 100" fill="currentColor" aria-hidden="true">
+   <path d="M0 0H22V39H59V0H81V100H59V59H22V100H0Z"/>
+   <path fill-rule="evenodd" d="M85 100L119 0H145L179 100H155L149 79H114L108 100ZM119 61H144L132 21Z"/>
+   <path d="M174 0H198L220 76L242 0H266L233 100H207Z"/>
+  </svg></div>
+ </div>
+</div>
+<script>
+ // Paint a font-independent title before the application bundle finishes.
+ if(!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches && Element.prototype.animate){
+  const screen=document.querySelector('#intro')
+  screen.hidden=false
+  document.documentElement.classList.add('opening')
+  window.introLimit=setTimeout(()=>{
+   screen.dispatchEvent(new Event('expire'))
+   screen.remove()
+   document.documentElement.classList.remove('opening')
+   document.getElementById('root')?.removeAttribute('inert')
+  },9000)
+ }
+</script>
+<div id="root"><h1>Madhav J Niravath</h1>Robotics and Automation student at ASIET, Kalady. Explore my ROS simulations on <a href="https://github.com/madhavj-gyomey">GitHub</a>.</div></body></html>
